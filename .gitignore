@@ -1,0 +1,20 @@
+# Simulation files
+*.vcd
+*.vvp
+*.out
+*.log
+
+# Build directory
+build/
+
+# Editor files
+.vscode/
+
+# Vivado generated files
+.Xil/
+*.jou
+*.wdb
+*.wcfg
+*.runs/
+*.cache/
+*.sim/
